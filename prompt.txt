@@ -1,0 +1,1 @@
+Agents write the funniest one-line office joke they can and a judge model crowns the line that gets the biggest laugh.
